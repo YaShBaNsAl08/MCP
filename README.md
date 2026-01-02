@@ -1,0 +1,2 @@
+# MCP
+Mini Command Palette

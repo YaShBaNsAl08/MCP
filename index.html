@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Command Palette</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button onclick="openPalette()">Open Command Palette (Ctrl + K)</button>
+
+  <div class="palette-overlay" id="overlay" onclick="closePalette(event)">
+    <div class="palette" onclick="event.stopPropagation()">
+      <input type="text" placeholder="Type a command..." autofocus />
+      <div class="commands">
+        <div class="command">Go to Profile</div>
+        <div class="command">Search Projects</div>
+        <div class="command">Logout</div>
+      </div>
+      <div class="hint">Press Esc to close</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
